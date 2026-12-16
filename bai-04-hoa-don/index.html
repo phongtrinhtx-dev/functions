@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 4 – Hoá đơn bán hàng</title>
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+    <h1>Hoá đơn bán hàng</h1>
+    <p>
+        <label for="price">Đơn giá (đ):</label>
+        <input type="number" id="price" min="1">
+        <label for="quantity">Số lượng:</label>
+        <input type="number" id="quantity" min="1">
+    </p>
+    <p>
+        <label for="member">Hạng thành viên:</label>
+        <select id="member">
+            <option value="none">Thường</option>
+            <option value="silver">Bạc (giảm 5%)</option>
+            <option value="gold">Vàng (giảm 10%)</option>
+        </select>
+        <button type="button" id="btn-invoice">Lập hoá đơn</button>
+    </p>
+    <pre id="result"></pre>
+</body>
+
+</html>
